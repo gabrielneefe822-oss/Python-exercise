@@ -8,10 +8,10 @@ belajar pemrograman setelah C++ dan Shell scripting
 program ini ditujukan untuk mengecek apakah sebuah password memenuhi syarat agar bisa digunakan.
 
 Syarat :
-    - Minimal memiliki 8 karakter
-    - Memiliki huruf besar
-    - Memiliki huruf kecil
-    - Memiliki angka didalamnya
+- Minimal memiliki 8 karakter
+- Memiliki huruf besar
+- Memiliki huruf kecil
+- Memiliki angka di dalamnya
 
 lalu disertai library pip bernama pwinput untuk menyamarkan input yang diberikan kepada program.
 Mungkin program ini akan saya update untuk menyimpan file password user di database setalah saya belajar
