@@ -65,4 +65,4 @@ while True:
 		print("Error : Pengalkulasian hanya menerima input angka (1+1)")
 		continue
 
-	keluaran = calculating(num1, op, num2) # nilai "return hasil" yang ditangkap variabel keluaran.
+	calculating(num1, op, num2) # nilai "return hasil" yang ditangkap variabel keluaran.
